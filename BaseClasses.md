@@ -1,0 +1,1 @@
+This directory contains scripts that can be used as base classes, for general components or c# classes.
